@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>F1 Pilot Kartları — Tam Boy</title>
+<style>
+  :root{
+    --gap:24px;
+    --radius:16px;
+    --shadow:0 6px 16px rgba(0,0,0,.12);
+    --brand:#d40000;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family: Inter, system-ui, -apple-system, Arial, sans-serif;
+    background:#f7f7f8; margin:0; padding:32px;
+    color:#111;
+  }
+  h1{
+    text-align:center; margin:0 0 28px; font-size:28px; font-weight:800;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap:var(--gap);
+    align-items:stretch;
+  }
+  .card{
+    background:#fff; border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:16px 16px 18px;
+    display:flex; flex-direction:column; gap:12px;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{ transform: translateY(-4px); box-shadow:0 10px 24px rgba(0,0,0,.16) }
+
+  /* Görsel kutusu: sabit oran + tam boy sığdırma */
+  .img-box{
+    width:100%;
+    aspect-ratio: 3 / 5;              /* Hepsine aynı dikey oran */
+    background:#fff;
+    border-radius:12px;
+    display:flex; align-items:flex-end; justify-content:center;
+    padding:6px;                       /* Ayakkabı/baş boşlukları için küçük tampon */
+    overflow:hidden;
+  }
+  .img-box img{
+    height:100%; width:auto;           /* Tam boy sığdır, oranı koru */
+    object-fit:contain; display:block;
+    image-rendering:-webkit-optimize-contrast;
+  }
+
+  .title{font-size:18px; font-weight:800; margin:2px 0 0}
+  .team{font-size:14px; opacity:.8}
+  .btn{
+    margin-top:auto;
+    background:var(--brand); color:#fff; border:0; border-radius:10px;
+    padding:10px 14px; font-weight:700; cursor:pointer;
+  }
+  .btn:hover{ filter:brightness(0.92) }
+</style>
+</head>
+<body>
+  <h1>Formula 1 Pilotları</h1>
+  <div class="grid">
+
+    <!-- 1 Max Verstappen -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/3ys4utg.png" alt="Max Verstappen">
+      </div>
+      <div class="title">Max Verstappen</div>
+      <div class="team">Red Bull Racing</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 2 Lewis Hamilton -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/dhtd7ad.png" alt="Lewis Hamilton">
+      </div>
+      <div class="title">Lewis Hamilton</div>
+      <div class="team">Mercedes</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 3 Charles Leclerc -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/283gde3.png" alt="Charles Leclerc">
+      </div>
+      <div class="title">Charles Leclerc</div>
+      <div class="team">Ferrari</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 4 Lando Norris -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/cy49ewe.png" alt="Lando Norris">
+      </div>
+      <div class="title">Lando Norris</div>
+      <div class="team">McLaren</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 5 Yuki Tsunoda -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/okhqtwk.png" alt="Yuki Tsunoda">
+      </div>
+      <div class="title">Yuki Tsunoda</div>
+      <div class="team">Red Bull Racing</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 6 Carlos Sainz -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/lkzlwf2.png" alt="Carlos Sainz">
+      </div>
+      <div class="title">Carlos Sainz</div>
+      <div class="team">Ferrari</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 7 Oscar Piastri -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/cxde0gs.png" alt="Oscar Piastri">
+      </div>
+      <div class="title">Oscar Piastri</div>
+      <div class="team">McLaren</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 8 Esteban Ocon -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/qnf2k8f.png" alt="Esteban Ocon">
+      </div>
+      <div class="title">Esteban Ocon</div>
+      <div class="team">Alpine</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 9 George Russell -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/k9yciy4.png" alt="George Russell">
+      </div>
+      <div class="title">George Russell</div>
+      <div class="team">Mercedes</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 10 Fernando Alonso -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/1bs7s78.png" alt="Fernando Alonso">
+      </div>
+      <div class="title">Fernando Alonso</div>
+      <div class="team">Aston Martin</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 11 Alex Albon -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/jr7njb8.png" alt="Alex Albon">
+      </div>
+      <div class="title">Alex Albon</div>
+      <div class="team">Williams</div>
+      <button class="btn">Detay</button>
+    </div>
+
+    <!-- 12 Nico Hülkenberg (örnek tam boy) -->
+    <div class="card">
+      <div class="img-box">
+        <img src="https://i.hizliresim.com/pcr71nr.png" alt="Nico Hülkenberg">
+      </div>
+      <div class="title">Nico Hülkenberg</div>
+      <div class="team">Haas</div>
+      <button class="btn">Detay</button>
+    </div>
+
+  </div>
+</body>
+</html>
